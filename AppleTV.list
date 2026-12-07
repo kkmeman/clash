@@ -5,7 +5,6 @@
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 2
 # PROCESS-NAME: 2
-# IP-CIDR: 9
 # TOTAL: 22
 DOMAIN,hls-amt.itunes.apple.com
 DOMAIN,hls.itunes.apple.com
